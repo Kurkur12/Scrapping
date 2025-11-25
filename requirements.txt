@@ -2,6 +2,10 @@ flask
 twikit
 SQLAlchemy
 PyMySQL
-requests
+requests>=2.25.1
+browser_cookie3>=0.17.5
 python-dotenv
 PyMySQL
+browser_cookie3
+beautifulsoup4>=4.9.3
+
