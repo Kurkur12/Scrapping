@@ -1,0 +1,7 @@
+flask
+twikit
+SQLAlchemy
+PyMySQL
+requests
+python-dotenv
+PyMySQL
